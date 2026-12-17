@@ -21,13 +21,13 @@ chmod +x hello.sh
 Execute the script:
 
 ```bash
-./hello.sh Alice
+./hello.sh Julianne
 ```
 
 Alternatively, run it directly using Bash:
 
 ```bash
-bash hello.sh Alice
+bash hello.sh Julianne
 ```
 
 ## 2. Python Script
@@ -39,7 +39,7 @@ Python is an interpreted programming language. It is executed using the Python i
 **How to run:**
 
 ```bash
-python3 hello.py Alice
+python3 hello.py Julianne
 ```
 
 ## 3. Sample Output
@@ -47,7 +47,7 @@ python3 hello.py Alice
 Both scripts produce the following output format:
 
 ```text
-Hello Alice, right now the time is 2026-12-15 05:42:52 EST (-0500)
+Hello Julianne, right now the time is 2026-12-17 07:51:03 EST (-0500)
 ```
 
 The actual date, time and timezone will depend on the system's current timezone.
